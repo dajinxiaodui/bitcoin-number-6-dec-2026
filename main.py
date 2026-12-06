@@ -23,9 +23,9 @@ TARGET = "00:00 UTC on 8 December 2026"
 # The call sits between spot and that resistance: a partial rebound,
 # not a full reclaim, which is what the capped-recovery story supports.
 REASON = (
-    "After a 28% weekly slide to a $40,800 low, dip buyers and "
-    "short-covering lift price back toward the $45,500 4 December close, "
-    "but thin weekend volume caps the rebound just short of it."
+    "After a 28% weekly slide to a $40,800 low, dip-buying and "
+    "short-covering drive a ~10% bounce, but the $45,500 4 December "
+    "close caps it $700 short."
 )
 
 ENTRY = f"Bitcoin: ${PRICE_USD:,} at {TARGET}. {REASON}"
